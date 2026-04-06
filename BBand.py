@@ -3,7 +3,7 @@ import yfinance as yf
 import pandas as pd
 import math
 
-
+print("test")
 class BollingerBandsStrategy(bt.Strategy):
     params = (
         ("period", 20),
