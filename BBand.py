@@ -4,6 +4,8 @@ import pandas as pd
 import math
 
 print("test")
+print("test2")
+
 class BollingerBandsStrategy(bt.Strategy):
     params = (
         ("period", 20),
