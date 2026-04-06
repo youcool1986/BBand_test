@@ -4,7 +4,7 @@ import pandas as pd
 import math
 
 print("test")
-print("test2")
+print("test3")
 
 class BollingerBandsStrategy(bt.Strategy):
     params = (
